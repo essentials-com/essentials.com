@@ -1,20 +1,6 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "domains": [
-    {
-      "date": "2026-10-30",
-      "domains": {
-        "essentials.com": 1263,
-        "essentials.co.uk": 177,
-        "essentials.uk": 93,
-        "essentials.net": 184,
-        "essentials.eu": 123,
-        "essentials.us": 139,
-        "essentials.fr": 130,
-        "essentials.hk": 116,
-        "essentials.tw": 113
-      }
-    },
     {
       "date": "2026-10-31",
       "domains": {
@@ -410,45 +396,48 @@
     {
       "date": "2026-11-28",
       "domains": {
-        "essentials.com": 1657,
-        "essentials.co.uk": 222,
+        "essentials.com": 1666,
+        "essentials.co.uk": 224,
         "essentials.uk": 121,
-        "essentials.net": 172,
+        "essentials.net": 174,
         "essentials.eu": 124,
         "essentials.us": 151,
         "essentials.fr": 162,
         "essentials.hk": 256,
         "essentials.tw": 117
       }
+    },
+    {
+      "date": "2026-11-29",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Chrome": 882,
-    "Unknown": 876,
-    "MobileSafari": 504,
-    "ChromeMobile": 231,
-    "Firefox": 130,
-    "Safari": 129,
+    "Unknown": 948,
+    "Chrome": 881,
+    "MobileSafari": 533,
+    "ChromeMobile": 238,
+    "Safari": 125,
+    "Firefox": 125,
     "Edge": 51,
-    "GoogleBot": 14,
-    "MobileSafariWebview": 13,
-    "ChromeMobileWebview": 13,
+    "GoogleBot": 15,
+    "MobileSafariWebview": 15,
+    "ChromeMobileWebview": 15,
+    "SamsungInternet": 10,
     "ChromeDerivative": 10,
-    "SamsungInternet": 8,
-    "Curl": 7,
+    "Curl": 6,
     "BingBot": 5,
     "Opera": 4,
-    "Instagram": 3,
     "YandexBot": 3,
-    "OperaMobile": 2,
-    "ChromeHeadless": 2,
-    "Silk": 1,
-    "Facebook": 1,
-    "Brave": 1,
+    "Instagram": 3,
+    "ChromeHeadless": 3,
+    "Facebook": 2,
+    "Brave": 2,
     "AppleBot": 1,
-    "UCBrowserMobile": 0,
-    "Wget": 0,
+    "OperaMobile": 1,
+    "Silk": 1,
     "FirefoxMobile": 0,
+    "Wget": 0,
     "Yandex": 0,
     "TwitterBot": 0,
     "Chromium": 0,
