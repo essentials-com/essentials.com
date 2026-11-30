@@ -396,26 +396,30 @@
     {
       "date": "2026-11-29",
       "domains": {
-        "essentials.com": 1699,
+        "essentials.com": 1702,
         "essentials.co.uk": 212,
         "essentials.uk": 180,
         "essentials.net": 202,
         "essentials.eu": 135,
         "essentials.us": 165,
         "essentials.fr": 158,
-        "essentials.hk": 146,
+        "essentials.hk": 147,
         "essentials.tw": 112
       }
     },
     {
       "date": "2026-11-30",
-      "domains": {}
+      "domains": {
+        "essentials.com": 8,
+        "essentials.net": 1,
+        "essentials.us": 1
+      }
     }
   ],
   "browsers": {
     "Unknown": 995,
     "Chrome": 736,
-    "MobileSafari": 543,
+    "MobileSafari": 544,
     "ChromeMobile": 234,
     "Safari": 119,
     "Firefox": 117,
