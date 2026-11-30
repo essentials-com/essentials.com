@@ -1,20 +1,6 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "domains": [
-    {
-      "date": "2026-10-31",
-      "domains": {
-        "essentials.com": 1173,
-        "essentials.co.uk": 181,
-        "essentials.uk": 143,
-        "essentials.net": 156,
-        "essentials.eu": 100,
-        "essentials.us": 124,
-        "essentials.fr": 130,
-        "essentials.hk": 104,
-        "essentials.tw": 97
-      }
-    },
     {
       "date": "2026-11-01",
       "domains": {
@@ -410,48 +396,53 @@
     {
       "date": "2026-11-29",
       "domains": {
-        "essentials.com": 1695,
+        "essentials.com": 1699,
         "essentials.co.uk": 212,
         "essentials.uk": 180,
-        "essentials.net": 201,
+        "essentials.net": 202,
         "essentials.eu": 135,
-        "essentials.us": 164,
-        "essentials.fr": 156,
+        "essentials.us": 165,
+        "essentials.fr": 158,
         "essentials.hk": 146,
         "essentials.tw": 112
       }
+    },
+    {
+      "date": "2026-11-30",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Unknown": 949,
-    "Chrome": 881,
-    "MobileSafari": 534,
-    "ChromeMobile": 238,
-    "Safari": 125,
-    "Firefox": 125,
-    "Edge": 51,
-    "GoogleBot": 15,
-    "MobileSafariWebview": 15,
-    "ChromeMobileWebview": 15,
-    "SamsungInternet": 10,
-    "ChromeDerivative": 10,
+    "Unknown": 995,
+    "Chrome": 736,
+    "MobileSafari": 543,
+    "ChromeMobile": 234,
+    "Safari": 119,
+    "Firefox": 117,
+    "Edge": 45,
+    "GoogleBot": 19,
+    "MobileSafariWebview": 16,
+    "ChromeMobileWebview": 16,
+    "SamsungInternet": 9,
+    "ChromeDerivative": 9,
+    "BingBot": 6,
     "Curl": 6,
-    "BingBot": 5,
     "Opera": 4,
     "YandexBot": 3,
-    "Instagram": 3,
-    "ChromeHeadless": 3,
-    "Facebook": 2,
+    "Instagram": 2,
+    "ChromeHeadless": 2,
     "Brave": 2,
-    "AppleBot": 1,
+    "FirefoxMobile": 1,
     "OperaMobile": 1,
+    "Facebook": 1,
     "Silk": 1,
-    "FirefoxMobile": 0,
+    "AppleBot": 1,
     "Wget": 0,
     "Yandex": 0,
     "TwitterBot": 0,
     "Chromium": 0,
     "IE": 0,
-    "Pinterest": 0
+    "Pinterest": 0,
+    "SamsungTV": 0
   }
 }
