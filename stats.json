@@ -412,13 +412,13 @@
       "domains": {
         "essentials.com": 588,
         "essentials.co.uk": 87,
-        "essentials.uk": 39,
-        "essentials.net": 60,
+        "essentials.uk": 40,
+        "essentials.net": 62,
         "essentials.eu": 60,
-        "essentials.us": 42,
+        "essentials.us": 46,
         "essentials.fr": 71,
-        "essentials.hk": 40,
-        "essentials.tw": 34
+        "essentials.hk": 41,
+        "essentials.tw": 35
       }
     }
   ],
