@@ -1,24 +1,10 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "domains": [
-    {
-      "date": "2026-11-04",
-      "domains": {
-        "essentials.com": 1315,
-        "essentials.co.uk": 193,
-        "essentials.uk": 110,
-        "essentials.net": 229,
-        "essentials.eu": 139,
-        "essentials.us": 169,
-        "essentials.fr": 156,
-        "essentials.hk": 107,
-        "essentials.tw": 131
-      }
-    },
     {
       "date": "2026-11-05",
       "domains": {
-        "essentials.com": 1388,
+        "essentials.com": 1389,
         "essentials.co.uk": 185,
         "essentials.uk": 107,
         "essentials.net": 180,
@@ -130,7 +116,7 @@
     {
       "date": "2026-11-13",
       "domains": {
-        "essentials.com": 1466,
+        "essentials.com": 1464,
         "essentials.co.uk": 191,
         "essentials.uk": 103,
         "essentials.net": 203,
@@ -256,7 +242,7 @@
     {
       "date": "2026-11-22",
       "domains": {
-        "essentials.com": 1818,
+        "essentials.com": 1819,
         "essentials.co.uk": 162,
         "essentials.uk": 96,
         "essentials.net": 154,
@@ -298,7 +284,7 @@
     {
       "date": "2026-11-25",
       "domains": {
-        "essentials.com": 1822,
+        "essentials.com": 1824,
         "essentials.co.uk": 197,
         "essentials.uk": 74,
         "essentials.net": 257,
@@ -396,7 +382,7 @@
     {
       "date": "2026-12-02",
       "domains": {
-        "essentials.com": 1977,
+        "essentials.com": 1978,
         "essentials.co.uk": 244,
         "essentials.uk": 118,
         "essentials.net": 205,
@@ -410,47 +396,49 @@
     {
       "date": "2026-12-03",
       "domains": {
-        "essentials.com": 1718,
+        "essentials.com": 1724,
         "essentials.co.uk": 226,
         "essentials.uk": 126,
         "essentials.net": 185,
-        "essentials.eu": 155,
+        "essentials.eu": 156,
         "essentials.us": 139,
-        "essentials.fr": 158,
+        "essentials.fr": 159,
         "essentials.hk": 103,
         "essentials.tw": 108
       }
+    },
+    {
+      "date": "2026-12-04",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Unknown": 1075,
-    "Chrome": 788,
-    "MobileSafari": 544,
-    "ChromeMobile": 237,
-    "Safari": 103,
-    "Firefox": 89,
-    "Edge": 37,
+    "Unknown": 1058,
+    "Chrome": 759,
+    "MobileSafari": 543,
+    "ChromeMobile": 231,
+    "Safari": 100,
+    "Firefox": 94,
+    "Edge": 42,
     "GoogleBot": 23,
-    "MobileSafariWebview": 16,
+    "MobileSafariWebview": 15,
     "ChromeMobileWebview": 15,
-    "SamsungInternet": 9,
-    "ChromeDerivative": 8,
+    "SamsungInternet": 10,
+    "ChromeDerivative": 9,
     "BingBot": 6,
+    "Opera": 5,
     "Curl": 5,
-    "Opera": 4,
     "Facebook": 3,
     "Brave": 3,
     "ChromeHeadless": 3,
-    "Instagram": 2,
     "AppleBot": 2,
+    "Instagram": 2,
+    "IE": 1,
     "Silk": 1,
     "YandexBot": 1,
-    "OperaMobile": 1,
-    "IE": 1,
     "FirefoxMobile": 1,
+    "OperaMobile": 1,
     "Yandex": 1,
-    "TwitterBot": 0,
-    "Chromium": 0,
     "Pinterest": 0,
     "Wget": 0,
     "SmartTV": 0,
