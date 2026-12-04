@@ -4,7 +4,7 @@
     {
       "date": "2026-11-05",
       "domains": {
-        "essentials.com": 1389,
+        "essentials.com": 1388,
         "essentials.co.uk": 185,
         "essentials.uk": 107,
         "essentials.net": 180,
@@ -116,7 +116,7 @@
     {
       "date": "2026-11-13",
       "domains": {
-        "essentials.com": 1464,
+        "essentials.com": 1466,
         "essentials.co.uk": 191,
         "essentials.uk": 103,
         "essentials.net": 203,
@@ -242,7 +242,7 @@
     {
       "date": "2026-11-22",
       "domains": {
-        "essentials.com": 1819,
+        "essentials.com": 1818,
         "essentials.co.uk": 162,
         "essentials.uk": 96,
         "essentials.net": 154,
@@ -284,7 +284,7 @@
     {
       "date": "2026-11-25",
       "domains": {
-        "essentials.com": 1824,
+        "essentials.com": 1822,
         "essentials.co.uk": 197,
         "essentials.uk": 74,
         "essentials.net": 257,
@@ -382,7 +382,7 @@
     {
       "date": "2026-12-02",
       "domains": {
-        "essentials.com": 1978,
+        "essentials.com": 1977,
         "essentials.co.uk": 244,
         "essentials.uk": 118,
         "essentials.net": 205,
@@ -396,26 +396,33 @@
     {
       "date": "2026-12-03",
       "domains": {
-        "essentials.com": 1724,
+        "essentials.com": 1730,
         "essentials.co.uk": 226,
         "essentials.uk": 126,
         "essentials.net": 185,
         "essentials.eu": 156,
         "essentials.us": 139,
-        "essentials.fr": 159,
+        "essentials.fr": 160,
         "essentials.hk": 103,
         "essentials.tw": 108
       }
     },
     {
       "date": "2026-12-04",
-      "domains": {}
+      "domains": {
+        "essentials.com": 7,
+        "essentials.co.uk": 2,
+        "essentials.net": 1,
+        "essentials.fr": 2,
+        "essentials.hk": 1,
+        "essentials.tw": 2
+      }
     }
   ],
   "browsers": {
     "Unknown": 1058,
-    "Chrome": 759,
-    "MobileSafari": 543,
+    "Chrome": 760,
+    "MobileSafari": 544,
     "ChromeMobile": 231,
     "Safari": 100,
     "Firefox": 94,
