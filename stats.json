@@ -410,14 +410,14 @@
     {
       "date": "2026-12-04",
       "domains": {
-        "essentials.com": 381,
+        "essentials.com": 391,
         "essentials.co.uk": 34,
-        "essentials.uk": 105,
-        "essentials.net": 45,
+        "essentials.uk": 107,
+        "essentials.net": 48,
         "essentials.eu": 15,
         "essentials.us": 34,
-        "essentials.fr": 20,
-        "essentials.hk": 22,
+        "essentials.fr": 21,
+        "essentials.hk": 23,
         "essentials.tw": 23
       }
     }
