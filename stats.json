@@ -1,20 +1,6 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "domains": [
-    {
-      "date": "2026-11-05",
-      "domains": {
-        "essentials.com": 1388,
-        "essentials.co.uk": 185,
-        "essentials.uk": 107,
-        "essentials.net": 180,
-        "essentials.eu": 154,
-        "essentials.us": 125,
-        "essentials.fr": 119,
-        "essentials.hk": 153,
-        "essentials.tw": 151
-      }
-    },
     {
       "date": "2026-11-06",
       "domains": {
@@ -410,48 +396,52 @@
     {
       "date": "2026-12-04",
       "domains": {
-        "essentials.com": 1756,
-        "essentials.co.uk": 242,
+        "essentials.com": 1760,
+        "essentials.co.uk": 243,
         "essentials.uk": 248,
         "essentials.net": 207,
         "essentials.eu": 119,
         "essentials.us": 160,
         "essentials.fr": 146,
         "essentials.hk": 106,
-        "essentials.tw": 112
+        "essentials.tw": 113
       }
+    },
+    {
+      "date": "2026-12-05",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Unknown": 1058,
-    "Chrome": 760,
-    "MobileSafari": 544,
-    "ChromeMobile": 231,
+    "Unknown": 1113,
+    "Chrome": 832,
+    "MobileSafari": 505,
+    "ChromeMobile": 216,
     "Safari": 100,
-    "Firefox": 94,
+    "Firefox": 98,
     "Edge": 42,
-    "GoogleBot": 23,
-    "MobileSafariWebview": 15,
-    "ChromeMobileWebview": 15,
+    "GoogleBot": 25,
+    "MobileSafariWebview": 16,
+    "ChromeMobileWebview": 12,
     "SamsungInternet": 10,
-    "ChromeDerivative": 9,
+    "ChromeDerivative": 10,
     "BingBot": 6,
     "Opera": 5,
     "Curl": 5,
-    "Facebook": 3,
     "Brave": 3,
     "ChromeHeadless": 3,
     "AppleBot": 2,
+    "OperaMobile": 2,
+    "Facebook": 2,
     "Instagram": 2,
-    "IE": 1,
-    "Silk": 1,
-    "YandexBot": 1,
     "FirefoxMobile": 1,
-    "OperaMobile": 1,
     "Yandex": 1,
     "Pinterest": 0,
+    "YandexBot": 0,
     "Wget": 0,
     "SmartTV": 0,
+    "IE": 0,
+    "Silk": 0,
     "SamsungTV": 0
   }
 }
