@@ -1,20 +1,6 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "domains": [
-    {
-      "date": "2026-11-06",
-      "domains": {
-        "essentials.com": 1357,
-        "essentials.co.uk": 158,
-        "essentials.uk": 117,
-        "essentials.net": 153,
-        "essentials.eu": 142,
-        "essentials.us": 126,
-        "essentials.fr": 126,
-        "essentials.hk": 121,
-        "essentials.tw": 123
-      }
-    },
     {
       "date": "2026-11-07",
       "domains": {
@@ -410,44 +396,53 @@
     {
       "date": "2026-12-05",
       "domains": {
-        "essentials.com": 1593,
+        "essentials.com": 1595,
         "essentials.co.uk": 166,
-        "essentials.uk": 123,
+        "essentials.uk": 124,
         "essentials.net": 176,
-        "essentials.eu": 124,
+        "essentials.eu": 126,
         "essentials.us": 149,
-        "essentials.fr": 122,
-        "essentials.hk": 105,
+        "essentials.fr": 123,
+        "essentials.hk": 116,
         "essentials.tw": 72
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "domains": {
+        "essentials.com": 14,
+        "essentials.co.uk": 2,
+        "essentials.uk": 2,
+        "essentials.hk": 3
       }
     }
   ],
   "browsers": {
-    "Unknown": 1113,
-    "Chrome": 832,
-    "MobileSafari": 506,
-    "ChromeMobile": 215,
-    "Safari": 100,
-    "Firefox": 98,
-    "Edge": 42,
-    "GoogleBot": 25,
-    "MobileSafariWebview": 16,
-    "ChromeMobileWebview": 12,
-    "SamsungInternet": 10,
+    "Unknown": 1136,
+    "Chrome": 839,
+    "MobileSafari": 486,
+    "ChromeMobile": 209,
+    "Safari": 102,
+    "Firefox": 96,
+    "Edge": 44,
+    "GoogleBot": 27,
+    "MobileSafariWebview": 13,
+    "ChromeMobileWebview": 10,
     "ChromeDerivative": 10,
-    "BingBot": 6,
+    "SamsungInternet": 9,
+    "BingBot": 7,
     "Opera": 5,
     "Curl": 5,
-    "Brave": 3,
+    "AppleBot": 3,
     "ChromeHeadless": 3,
-    "AppleBot": 2,
+    "Instagram": 2,
     "OperaMobile": 2,
     "Facebook": 2,
-    "Instagram": 2,
+    "Brave": 2,
     "FirefoxMobile": 1,
     "Yandex": 1,
-    "Pinterest": 0,
     "YandexBot": 0,
+    "Pinterest": 0,
     "Wget": 0,
     "SmartTV": 0,
     "IE": 0,
