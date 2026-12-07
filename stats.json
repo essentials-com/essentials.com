@@ -68,7 +68,7 @@
         "essentials.us": 179,
         "essentials.fr": 159,
         "essentials.hk": 179,
-        "essentials.tw": 104
+        "essentials.tw": 103
       }
     },
     {
@@ -152,7 +152,7 @@
         "essentials.us": 123,
         "essentials.fr": 159,
         "essentials.hk": 94,
-        "essentials.tw": 86
+        "essentials.tw": 85
       }
     },
     {
@@ -396,10 +396,10 @@
     {
       "date": "2026-12-06",
       "domains": {
-        "essentials.com": 1668,
-        "essentials.co.uk": 191,
+        "essentials.com": 1672,
+        "essentials.co.uk": 192,
         "essentials.uk": 128,
-        "essentials.net": 151,
+        "essentials.net": 152,
         "essentials.eu": 113,
         "essentials.us": 166,
         "essentials.fr": 126,
@@ -409,12 +409,17 @@
     },
     {
       "date": "2026-12-07",
-      "domains": {}
+      "domains": {
+        "essentials.com": 4,
+        "essentials.co.uk": 1,
+        "essentials.net": 1,
+        "essentials.hk": 1
+      }
     }
   ],
   "browsers": {
     "Unknown": 1168,
-    "Chrome": 921,
+    "Chrome": 922,
     "MobileSafari": 514,
     "ChromeMobile": 218,
     "Safari": 96,
