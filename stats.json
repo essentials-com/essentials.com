@@ -1,20 +1,6 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "domains": [
-    {
-      "date": "2026-11-07",
-      "domains": {
-        "essentials.com": 1329,
-        "essentials.co.uk": 179,
-        "essentials.uk": 85,
-        "essentials.net": 158,
-        "essentials.eu": 154,
-        "essentials.us": 113,
-        "essentials.fr": 135,
-        "essentials.hk": 102,
-        "essentials.tw": 80
-      }
-    },
     {
       "date": "2026-11-08",
       "domains": {
@@ -410,48 +396,50 @@
     {
       "date": "2026-12-06",
       "domains": {
-        "essentials.com": 1663,
-        "essentials.co.uk": 190,
+        "essentials.com": 1668,
+        "essentials.co.uk": 191,
         "essentials.uk": 128,
         "essentials.net": 151,
         "essentials.eu": 113,
-        "essentials.us": 161,
+        "essentials.us": 166,
         "essentials.fr": 126,
         "essentials.hk": 161,
-        "essentials.tw": 190
+        "essentials.tw": 191
       }
+    },
+    {
+      "date": "2026-12-07",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Unknown": 1136,
-    "Chrome": 839,
-    "MobileSafari": 486,
-    "ChromeMobile": 209,
-    "Safari": 102,
+    "Unknown": 1168,
+    "Chrome": 921,
+    "MobileSafari": 514,
+    "ChromeMobile": 218,
+    "Safari": 96,
     "Firefox": 96,
-    "Edge": 44,
-    "GoogleBot": 27,
-    "MobileSafariWebview": 13,
+    "Edge": 47,
+    "GoogleBot": 25,
+    "MobileSafariWebview": 14,
+    "ChromeDerivative": 12,
     "ChromeMobileWebview": 10,
-    "ChromeDerivative": 10,
     "SamsungInternet": 9,
-    "BingBot": 7,
+    "BingBot": 8,
     "Opera": 5,
     "Curl": 5,
     "AppleBot": 3,
+    "OperaMobile": 3,
     "ChromeHeadless": 3,
-    "Instagram": 2,
-    "OperaMobile": 2,
     "Facebook": 2,
     "Brave": 2,
     "FirefoxMobile": 1,
+    "Instagram": 1,
+    "YandexBot": 1,
     "Yandex": 1,
-    "YandexBot": 0,
-    "Pinterest": 0,
-    "Wget": 0,
     "SmartTV": 0,
     "IE": 0,
-    "Silk": 0,
-    "SamsungTV": 0
+    "Wget": 0,
+    "Silk": 0
   }
 }
