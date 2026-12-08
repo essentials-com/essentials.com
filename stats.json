@@ -1,20 +1,6 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "domains": [
-    {
-      "date": "2026-11-08",
-      "domains": {
-        "essentials.com": 1424,
-        "essentials.co.uk": 180,
-        "essentials.uk": 113,
-        "essentials.net": 167,
-        "essentials.eu": 119,
-        "essentials.us": 168,
-        "essentials.fr": 139,
-        "essentials.hk": 89,
-        "essentials.tw": 113
-      }
-    },
     {
       "date": "2026-11-09",
       "domains": {
@@ -68,7 +54,7 @@
         "essentials.us": 179,
         "essentials.fr": 159,
         "essentials.hk": 179,
-        "essentials.tw": 104
+        "essentials.tw": 103
       }
     },
     {
@@ -152,7 +138,7 @@
         "essentials.us": 123,
         "essentials.fr": 159,
         "essentials.hk": 94,
-        "essentials.tw": 86
+        "essentials.tw": 85
       }
     },
     {
@@ -410,45 +396,49 @@
     {
       "date": "2026-12-07",
       "domains": {
-        "essentials.com": 1773,
-        "essentials.co.uk": 173,
+        "essentials.com": 1776,
+        "essentials.co.uk": 174,
         "essentials.uk": 126,
         "essentials.net": 185,
         "essentials.eu": 106,
         "essentials.us": 127,
         "essentials.fr": 106,
-        "essentials.hk": 101,
-        "essentials.tw": 159
+        "essentials.hk": 106,
+        "essentials.tw": 160
       }
+    },
+    {
+      "date": "2026-12-08",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Unknown": 1168,
-    "Chrome": 922,
-    "MobileSafari": 514,
-    "ChromeMobile": 218,
-    "Safari": 96,
-    "Firefox": 96,
+    "Unknown": 1212,
+    "Chrome": 929,
+    "MobileSafari": 529,
+    "ChromeMobile": 217,
+    "Safari": 95,
+    "Firefox": 95,
     "Edge": 47,
-    "GoogleBot": 25,
+    "GoogleBot": 26,
+    "ChromeDerivative": 15,
     "MobileSafariWebview": 14,
-    "ChromeDerivative": 12,
-    "ChromeMobileWebview": 10,
-    "SamsungInternet": 9,
+    "SamsungInternet": 10,
+    "ChromeMobileWebview": 9,
     "BingBot": 8,
+    "Curl": 7,
     "Opera": 5,
-    "Curl": 5,
-    "AppleBot": 3,
     "OperaMobile": 3,
     "ChromeHeadless": 3,
-    "Facebook": 2,
+    "AppleBot": 3,
     "Brave": 2,
-    "FirefoxMobile": 1,
+    "Facebook": 1,
     "Instagram": 1,
+    "IE": 1,
+    "FirefoxMobile": 1,
     "YandexBot": 1,
     "Yandex": 1,
     "SmartTV": 0,
-    "IE": 0,
     "Wget": 0,
     "Silk": 0
   }
