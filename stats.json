@@ -1,20 +1,6 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "domains": [
-    {
-      "date": "2026-11-11",
-      "domains": {
-        "essentials.com": 1555,
-        "essentials.co.uk": 143,
-        "essentials.uk": 87,
-        "essentials.net": 167,
-        "essentials.eu": 105,
-        "essentials.us": 121,
-        "essentials.fr": 148,
-        "essentials.hk": 105,
-        "essentials.tw": 93
-      }
-    },
     {
       "date": "2026-11-12",
       "domains": {
@@ -410,45 +396,50 @@
     {
       "date": "2026-12-10",
       "domains": {
-        "essentials.com": 1692,
-        "essentials.co.uk": 174,
-        "essentials.uk": 115,
-        "essentials.net": 207,
+        "essentials.com": 1698,
+        "essentials.co.uk": 175,
+        "essentials.uk": 116,
+        "essentials.net": 208,
         "essentials.eu": 122,
         "essentials.us": 139,
         "essentials.fr": 132,
         "essentials.hk": 129,
         "essentials.tw": 148
       }
+    },
+    {
+      "date": "2026-12-11",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Unknown": 1307,
-    "Chrome": 1049,
-    "MobileSafari": 563,
-    "ChromeMobile": 233,
-    "Safari": 124,
-    "Firefox": 92,
-    "Edge": 46,
+    "Unknown": 1390,
+    "Chrome": 1104,
+    "MobileSafari": 562,
+    "ChromeMobile": 238,
+    "Safari": 125,
+    "Firefox": 84,
+    "Edge": 45,
     "GoogleBot": 29,
-    "ChromeDerivative": 14,
     "MobileSafariWebview": 13,
-    "BingBot": 11,
+    "ChromeDerivative": 13,
+    "Curl": 11,
+    "BingBot": 10,
+    "ChromeMobileWebview": 9,
     "SamsungInternet": 9,
-    "Curl": 9,
-    "ChromeMobileWebview": 7,
-    "Opera": 6,
-    "ChromeHeadless": 4,
-    "OperaMobile": 3,
+    "ChromeHeadless": 5,
+    "Opera": 4,
     "AppleBot": 3,
-    "FirefoxMobile": 2,
+    "OperaMobile": 3,
     "Brave": 2,
-    "YandexBot": 1,
+    "FirefoxMobile": 2,
     "Facebook": 1,
     "Instagram": 1,
-    "Silk": 0,
     "Yandex": 0,
+    "Silk": 0,
     "IE": 0,
-    "Chromium": 0
+    "YandexBot": 0,
+    "Chromium": 0,
+    "Wget": 0
   }
 }
