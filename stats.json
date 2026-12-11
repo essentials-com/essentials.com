@@ -396,10 +396,10 @@
     {
       "date": "2026-12-10",
       "domains": {
-        "essentials.com": 1698,
+        "essentials.com": 1704,
         "essentials.co.uk": 175,
         "essentials.uk": 116,
-        "essentials.net": 208,
+        "essentials.net": 209,
         "essentials.eu": 122,
         "essentials.us": 139,
         "essentials.fr": 132,
@@ -409,11 +409,13 @@
     },
     {
       "date": "2026-12-11",
-      "domains": {}
+      "domains": {
+        "essentials.com": 7
+      }
     }
   ],
   "browsers": {
-    "Unknown": 1390,
+    "Unknown": 1392,
     "Chrome": 1104,
     "MobileSafari": 562,
     "ChromeMobile": 238,
