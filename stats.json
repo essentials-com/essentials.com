@@ -12,13 +12,13 @@
         "essentials.us": 179,
         "essentials.fr": 159,
         "essentials.hk": 179,
-        "essentials.tw": 103
+        "essentials.tw": 104
       }
     },
     {
       "date": "2026-11-13",
       "domains": {
-        "essentials.com": 1464,
+        "essentials.com": 1466,
         "essentials.co.uk": 191,
         "essentials.uk": 103,
         "essentials.net": 203,
@@ -95,8 +95,8 @@
         "essentials.eu": 145,
         "essentials.us": 123,
         "essentials.fr": 159,
-        "essentials.hk": 95,
-        "essentials.tw": 85
+        "essentials.hk": 94,
+        "essentials.tw": 86
       }
     },
     {
@@ -144,7 +144,7 @@
     {
       "date": "2026-11-22",
       "domains": {
-        "essentials.com": 1819,
+        "essentials.com": 1818,
         "essentials.co.uk": 162,
         "essentials.uk": 96,
         "essentials.net": 154,
@@ -186,7 +186,7 @@
     {
       "date": "2026-11-25",
       "domains": {
-        "essentials.com": 1824,
+        "essentials.com": 1822,
         "essentials.co.uk": 197,
         "essentials.uk": 74,
         "essentials.net": 257,
@@ -284,7 +284,7 @@
     {
       "date": "2026-12-02",
       "domains": {
-        "essentials.com": 1978,
+        "essentials.com": 1977,
         "essentials.co.uk": 244,
         "essentials.uk": 118,
         "essentials.net": 205,
@@ -396,7 +396,7 @@
     {
       "date": "2026-12-10",
       "domains": {
-        "essentials.com": 1704,
+        "essentials.com": 1706,
         "essentials.co.uk": 175,
         "essentials.uk": 116,
         "essentials.net": 209,
@@ -410,22 +410,22 @@
     {
       "date": "2026-12-11",
       "domains": {
-        "essentials.com": 546,
-        "essentials.co.uk": 38,
+        "essentials.com": 553,
+        "essentials.co.uk": 40,
         "essentials.uk": 25,
-        "essentials.net": 45,
+        "essentials.net": 46,
         "essentials.eu": 29,
         "essentials.us": 20,
         "essentials.fr": 25,
         "essentials.hk": 27,
-        "essentials.tw": 33
+        "essentials.tw": 34
       }
     }
   ],
   "browsers": {
     "Unknown": 1392,
     "Chrome": 1104,
-    "MobileSafari": 562,
+    "MobileSafari": 563,
     "ChromeMobile": 238,
     "Safari": 125,
     "Firefox": 84,
