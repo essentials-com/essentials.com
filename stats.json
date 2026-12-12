@@ -1,20 +1,6 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "domains": [
-    {
-      "date": "2026-11-12",
-      "domains": {
-        "essentials.com": 1868,
-        "essentials.co.uk": 197,
-        "essentials.uk": 109,
-        "essentials.net": 177,
-        "essentials.eu": 145,
-        "essentials.us": 179,
-        "essentials.fr": 159,
-        "essentials.hk": 179,
-        "essentials.tw": 103
-      }
-    },
     {
       "date": "2026-11-13",
       "domains": {
@@ -410,46 +396,50 @@
     {
       "date": "2026-12-11",
       "domains": {
-        "essentials.com": 1731,
-        "essentials.co.uk": 202,
+        "essentials.com": 1737,
+        "essentials.co.uk": 203,
         "essentials.uk": 124,
-        "essentials.net": 205,
+        "essentials.net": 206,
         "essentials.eu": 151,
         "essentials.us": 138,
-        "essentials.fr": 147,
-        "essentials.hk": 139,
+        "essentials.fr": 148,
+        "essentials.hk": 140,
         "essentials.tw": 135
       }
+    },
+    {
+      "date": "2026-12-12",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Unknown": 1392,
-    "Chrome": 1104,
-    "MobileSafari": 562,
-    "ChromeMobile": 238,
-    "Safari": 125,
-    "Firefox": 84,
-    "Edge": 45,
-    "GoogleBot": 29,
-    "MobileSafariWebview": 13,
-    "ChromeDerivative": 13,
-    "Curl": 11,
-    "BingBot": 10,
-    "ChromeMobileWebview": 9,
-    "SamsungInternet": 9,
-    "ChromeHeadless": 5,
+    "Unknown": 1387,
+    "Chrome": 1107,
+    "MobileSafari": 577,
+    "ChromeMobile": 253,
+    "Safari": 126,
+    "Firefox": 75,
+    "Edge": 46,
+    "GoogleBot": 31,
+    "ChromeDerivative": 15,
+    "Curl": 12,
+    "BingBot": 11,
+    "MobileSafariWebview": 11,
+    "ChromeMobileWebview": 11,
+    "SamsungInternet": 11,
     "Opera": 4,
+    "ChromeHeadless": 4,
     "AppleBot": 3,
     "OperaMobile": 3,
+    "FirefoxMobile": 3,
     "Brave": 2,
-    "FirefoxMobile": 2,
+    "Instagram": 2,
+    "Silk": 1,
     "Facebook": 1,
-    "Instagram": 1,
-    "Yandex": 0,
-    "Silk": 0,
     "IE": 0,
     "YandexBot": 0,
     "Chromium": 0,
+    "Yandex": 0,
     "Wget": 0
   }
 }
