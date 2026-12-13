@@ -410,8 +410,10 @@
     {
       "date": "2026-12-13",
       "domains": {
-        "essentials.com": 6,
-        "essentials.net": 1
+        "essentials.com": 8,
+        "essentials.co.uk": 1,
+        "essentials.net": 4,
+        "essentials.eu": 2
       }
     }
   ],
