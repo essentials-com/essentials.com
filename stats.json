@@ -53,8 +53,8 @@
         "essentials.eu": 145,
         "essentials.us": 123,
         "essentials.fr": 159,
-        "essentials.hk": 94,
-        "essentials.tw": 86
+        "essentials.hk": 95,
+        "essentials.tw": 85
       }
     },
     {
@@ -102,7 +102,7 @@
     {
       "date": "2026-11-22",
       "domains": {
-        "essentials.com": 1818,
+        "essentials.com": 1819,
         "essentials.co.uk": 162,
         "essentials.uk": 96,
         "essentials.net": 154,
@@ -144,7 +144,7 @@
     {
       "date": "2026-11-25",
       "domains": {
-        "essentials.com": 1822,
+        "essentials.com": 1824,
         "essentials.co.uk": 197,
         "essentials.uk": 74,
         "essentials.net": 257,
@@ -242,7 +242,7 @@
     {
       "date": "2026-12-02",
       "domains": {
-        "essentials.com": 1977,
+        "essentials.com": 1978,
         "essentials.co.uk": 244,
         "essentials.uk": 118,
         "essentials.net": 205,
@@ -354,7 +354,7 @@
     {
       "date": "2026-12-10",
       "domains": {
-        "essentials.com": 1706,
+        "essentials.com": 1704,
         "essentials.co.uk": 175,
         "essentials.uk": 116,
         "essentials.net": 209,
@@ -372,7 +372,7 @@
         "essentials.co.uk": 204,
         "essentials.uk": 124,
         "essentials.net": 206,
-        "essentials.eu": 150,
+        "essentials.eu": 151,
         "essentials.us": 138,
         "essentials.fr": 148,
         "essentials.hk": 140,
@@ -410,14 +410,14 @@
     {
       "date": "2026-12-14",
       "domains": {
-        "essentials.com": 697,
+        "essentials.com": 698,
         "essentials.co.uk": 75,
         "essentials.uk": 42,
         "essentials.net": 56,
         "essentials.eu": 25,
         "essentials.us": 53,
-        "essentials.fr": 45,
-        "essentials.hk": 26,
+        "essentials.fr": 46,
+        "essentials.hk": 28,
         "essentials.tw": 25
       }
     }
@@ -425,10 +425,10 @@
   "browsers": {
     "Unknown": 1392,
     "Chrome": 1063,
-    "MobileSafari": 595,
+    "MobileSafari": 596,
     "ChromeMobile": 257,
     "Safari": 130,
-    "Firefox": 77,
+    "Firefox": 76,
     "Edge": 45,
     "GoogleBot": 30,
     "Curl": 17,
