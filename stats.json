@@ -88,7 +88,7 @@
     {
       "date": "2026-11-22",
       "domains": {
-        "essentials.com": 1818,
+        "essentials.com": 1819,
         "essentials.co.uk": 162,
         "essentials.uk": 96,
         "essentials.net": 154,
@@ -130,7 +130,7 @@
     {
       "date": "2026-11-25",
       "domains": {
-        "essentials.com": 1822,
+        "essentials.com": 1824,
         "essentials.co.uk": 197,
         "essentials.uk": 74,
         "essentials.net": 257,
@@ -228,7 +228,7 @@
     {
       "date": "2026-12-02",
       "domains": {
-        "essentials.com": 1977,
+        "essentials.com": 1978,
         "essentials.co.uk": 244,
         "essentials.uk": 118,
         "essentials.net": 205,
@@ -340,7 +340,7 @@
     {
       "date": "2026-12-10",
       "domains": {
-        "essentials.com": 1706,
+        "essentials.com": 1704,
         "essentials.co.uk": 175,
         "essentials.uk": 116,
         "essentials.net": 209,
@@ -410,9 +410,11 @@
     {
       "date": "2026-12-15",
       "domains": {
-        "essentials.com": 25,
-        "essentials.co.uk": 3,
-        "essentials.us": 1,
+        "essentials.com": 31,
+        "essentials.co.uk": 4,
+        "essentials.uk": 2,
+        "essentials.net": 1,
+        "essentials.us": 4,
         "essentials.fr": 2,
         "essentials.tw": 1
       }
@@ -430,8 +432,8 @@
     "Curl": 17,
     "ChromeMobileWebview": 16,
     "SamsungInternet": 13,
+    "MobileSafariWebview": 12,
     "BingBot": 11,
-    "MobileSafariWebview": 11,
     "ChromeDerivative": 11,
     "ChromeHeadless": 4,
     "Opera": 3,
