@@ -409,7 +409,10 @@
     },
     {
       "date": "2026-12-16",
-      "domains": {}
+      "domains": {
+        "essentials.com": 4,
+        "essentials.uk": 1
+      }
     }
   ],
   "browsers": {
@@ -417,7 +420,7 @@
     "Chrome": 1072,
     "MobileSafari": 605,
     "ChromeMobile": 261,
-    "Safari": 100,
+    "Safari": 101,
     "Firefox": 77,
     "Edge": 47,
     "GoogleBot": 31,
