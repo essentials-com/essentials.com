@@ -1,20 +1,6 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "domains": [
-    {
-      "date": "2026-11-17",
-      "domains": {
-        "essentials.com": 1868,
-        "essentials.co.uk": 247,
-        "essentials.uk": 155,
-        "essentials.net": 189,
-        "essentials.eu": 108,
-        "essentials.us": 160,
-        "essentials.fr": 182,
-        "essentials.hk": 113,
-        "essentials.tw": 100
-      }
-    },
     {
       "date": "2026-11-18",
       "domains": {
@@ -410,47 +396,51 @@
     {
       "date": "2026-12-16",
       "domains": {
-        "essentials.com": 1599,
-        "essentials.co.uk": 228,
+        "essentials.com": 1604,
+        "essentials.co.uk": 234,
         "essentials.uk": 137,
-        "essentials.net": 213,
-        "essentials.eu": 188,
-        "essentials.us": 118,
-        "essentials.fr": 161,
+        "essentials.net": 215,
+        "essentials.eu": 189,
+        "essentials.us": 120,
+        "essentials.fr": 162,
         "essentials.hk": 122,
         "essentials.tw": 125
       }
+    },
+    {
+      "date": "2026-12-17",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Unknown": 1335,
-    "Chrome": 1072,
-    "MobileSafari": 605,
-    "ChromeMobile": 261,
-    "Safari": 101,
+    "Unknown": 1330,
+    "Chrome": 1044,
+    "MobileSafari": 601,
+    "ChromeMobile": 249,
+    "Safari": 99,
     "Firefox": 77,
-    "Edge": 47,
-    "GoogleBot": 31,
-    "Curl": 19,
+    "Edge": 45,
+    "GoogleBot": 32,
+    "Curl": 20,
     "ChromeMobileWebview": 18,
-    "MobileSafariWebview": 12,
     "SamsungInternet": 12,
-    "BingBot": 11,
-    "ChromeDerivative": 10,
-    "ChromeHeadless": 4,
-    "Opera": 3,
+    "MobileSafariWebview": 11,
+    "ChromeDerivative": 11,
+    "BingBot": 9,
+    "Opera": 4,
     "OperaMobile": 3,
     "Instagram": 3,
+    "ChromeHeadless": 3,
     "AppleBot": 2,
-    "FirefoxMobile": 2,
     "Facebook": 2,
     "YandexBot": 2,
-    "Chromium": 1,
     "Silk": 1,
+    "FirefoxMobile": 1,
     "Yandex": 1,
     "Brave": 1,
     "Wget": 0,
     "TwitterBot": 0,
-    "IE": 0
+    "IE": 0,
+    "Chromium": 0
   }
 }
