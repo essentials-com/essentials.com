@@ -1,20 +1,6 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "domains": [
-    {
-      "date": "2026-11-18",
-      "domains": {
-        "essentials.com": 1654,
-        "essentials.co.uk": 166,
-        "essentials.uk": 100,
-        "essentials.net": 153,
-        "essentials.eu": 145,
-        "essentials.us": 123,
-        "essentials.fr": 159,
-        "essentials.hk": 94,
-        "essentials.tw": 86
-      }
-    },
     {
       "date": "2026-11-19",
       "domains": {
@@ -410,44 +396,48 @@
     {
       "date": "2026-12-17",
       "domains": {
-        "essentials.com": 1760,
+        "essentials.com": 1767,
         "essentials.co.uk": 202,
         "essentials.uk": 123,
         "essentials.net": 221,
         "essentials.eu": 139,
-        "essentials.us": 136,
-        "essentials.fr": 145,
+        "essentials.us": 137,
+        "essentials.fr": 147,
         "essentials.hk": 106,
         "essentials.tw": 128
       }
+    },
+    {
+      "date": "2026-12-18",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Unknown": 1331,
-    "Chrome": 1044,
-    "MobileSafari": 601,
-    "ChromeMobile": 249,
-    "Safari": 99,
-    "Firefox": 77,
-    "Edge": 45,
-    "GoogleBot": 32,
+    "Unknown": 1288,
+    "Chrome": 1033,
+    "MobileSafari": 606,
+    "ChromeMobile": 256,
+    "Safari": 101,
+    "Firefox": 75,
+    "Edge": 44,
+    "GoogleBot": 35,
     "Curl": 20,
-    "ChromeMobileWebview": 18,
-    "SamsungInternet": 12,
-    "MobileSafariWebview": 11,
-    "ChromeDerivative": 11,
-    "BingBot": 9,
+    "ChromeMobileWebview": 16,
+    "SamsungInternet": 13,
+    "MobileSafariWebview": 12,
+    "ChromeDerivative": 12,
+    "BingBot": 10,
     "Opera": 4,
+    "YandexBot": 4,
     "OperaMobile": 3,
-    "Instagram": 3,
     "ChromeHeadless": 3,
     "AppleBot": 2,
     "Facebook": 2,
-    "YandexBot": 2,
+    "Instagram": 2,
     "Silk": 1,
-    "FirefoxMobile": 1,
-    "Yandex": 1,
     "Brave": 1,
+    "Yandex": 1,
+    "FirefoxMobile": 0,
     "Wget": 0,
     "TwitterBot": 0,
     "IE": 0,
