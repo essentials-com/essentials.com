@@ -404,19 +404,22 @@
         "essentials.us": 200,
         "essentials.fr": 120,
         "essentials.hk": 90,
-        "essentials.tw": 98
+        "essentials.tw": 99
       }
     },
     {
       "date": "2026-12-21",
-      "domains": {}
+      "domains": {
+        "essentials.com": 8,
+        "essentials.tw": 2
+      }
     }
   ],
   "browsers": {
-    "Unknown": 1221,
-    "Chrome": 991,
+    "Unknown": 1222,
+    "Chrome": 992,
     "MobileSafari": 576,
-    "ChromeMobile": 223,
+    "ChromeMobile": 224,
     "Safari": 80,
     "Firefox": 71,
     "Edge": 46,
