@@ -410,10 +410,11 @@
     {
       "date": "2026-12-21",
       "domains": {
-        "essentials.com": 12,
+        "essentials.com": 20,
+        "essentials.eu": 1,
         "essentials.us": 2,
         "essentials.fr": 2,
-        "essentials.tw": 2
+        "essentials.tw": 3
       }
     }
   ],
