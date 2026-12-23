@@ -1,20 +1,6 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "domains": [
-    {
-      "date": "2026-11-23",
-      "domains": {
-        "essentials.com": 1919,
-        "essentials.co.uk": 169,
-        "essentials.uk": 93,
-        "essentials.net": 175,
-        "essentials.eu": 105,
-        "essentials.us": 140,
-        "essentials.fr": 108,
-        "essentials.hk": 81,
-        "essentials.tw": 91
-      }
-    },
     {
       "date": "2026-11-24",
       "domains": {
@@ -410,45 +396,48 @@
     {
       "date": "2026-12-22",
       "domains": {
-        "essentials.com": 1632,
-        "essentials.co.uk": 236,
-        "essentials.uk": 137,
-        "essentials.net": 205,
+        "essentials.com": 1638,
+        "essentials.co.uk": 237,
+        "essentials.uk": 140,
+        "essentials.net": 206,
         "essentials.eu": 132,
         "essentials.us": 155,
-        "essentials.fr": 148,
-        "essentials.hk": 107,
-        "essentials.tw": 100
+        "essentials.fr": 149,
+        "essentials.hk": 108,
+        "essentials.tw": 101
       }
+    },
+    {
+      "date": "2026-12-23",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Unknown": 1262,
-    "Chrome": 943,
-    "MobileSafari": 559,
-    "ChromeMobile": 229,
-    "Safari": 76,
-    "Firefox": 68,
+    "Unknown": 1336,
+    "Chrome": 928,
+    "MobileSafari": 549,
+    "ChromeMobile": 216,
+    "Safari": 72,
+    "Firefox": 69,
     "Edge": 53,
-    "GoogleBot": 27,
-    "ChromeDerivative": 25,
-    "Curl": 15,
+    "GoogleBot": 25,
+    "ChromeDerivative": 24,
+    "SamsungInternet": 12,
+    "Curl": 12,
     "MobileSafariWebview": 11,
-    "ChromeMobileWebview": 11,
-    "SamsungInternet": 11,
+    "ChromeMobileWebview": 10,
     "BingBot": 9,
     "Opera": 6,
     "YandexBot": 5,
+    "OperaMobile": 3,
     "ChromeHeadless": 3,
     "AppleBot": 2,
     "Yandex": 2,
-    "OperaMobile": 2,
-    "IE": 1,
     "Silk": 1,
-    "Instagram": 1,
     "Facebook": 1,
     "Brave": 1,
-    "Wget": 0,
-    "FirefoxMobile": 0
+    "Instagram": 1,
+    "IE": 1,
+    "FirefoxMobile": 1
   }
 }
