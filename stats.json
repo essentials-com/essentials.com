@@ -1,20 +1,6 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "domains": [
-    {
-      "date": "2026-11-25",
-      "domains": {
-        "essentials.com": 1822,
-        "essentials.co.uk": 197,
-        "essentials.uk": 74,
-        "essentials.net": 257,
-        "essentials.eu": 106,
-        "essentials.us": 128,
-        "essentials.fr": 121,
-        "essentials.hk": 71,
-        "essentials.tw": 151
-      }
-    },
     {
       "date": "2026-11-26",
       "domains": {
@@ -410,45 +396,50 @@
     {
       "date": "2026-12-24",
       "domains": {
-        "essentials.com": 1709,
+        "essentials.com": 1713,
         "essentials.co.uk": 235,
         "essentials.uk": 145,
-        "essentials.net": 238,
+        "essentials.net": 239,
         "essentials.eu": 134,
         "essentials.us": 118,
-        "essentials.fr": 147,
+        "essentials.fr": 148,
         "essentials.hk": 115,
         "essentials.tw": 137
       }
+    },
+    {
+      "date": "2026-12-25",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Unknown": 1316,
-    "Chrome": 892,
-    "MobileSafari": 549,
-    "ChromeMobile": 218,
-    "Firefox": 70,
-    "Safari": 69,
-    "Edge": 55,
-    "GoogleBot": 26,
+    "Unknown": 1353,
+    "Chrome": 880,
+    "MobileSafari": 546,
+    "ChromeMobile": 211,
+    "Firefox": 72,
+    "Safari": 62,
+    "Edge": 53,
     "ChromeDerivative": 24,
-    "SamsungInternet": 13,
-    "Curl": 13,
-    "MobileSafariWebview": 12,
-    "ChromeMobileWebview": 10,
-    "BingBot": 8,
-    "Opera": 5,
-    "YandexBot": 5,
+    "GoogleBot": 22,
+    "SamsungInternet": 12,
+    "MobileSafariWebview": 11,
+    "ChromeMobileWebview": 11,
+    "Curl": 11,
+    "BingBot": 9,
+    "Opera": 6,
+    "OperaMobile": 4,
     "ChromeHeadless": 4,
-    "OperaMobile": 3,
-    "Yandex": 2,
+    "YandexBot": 3,
     "AppleBot": 2,
-    "Facebook": 1,
+    "Yandex": 2,
+    "Instagram": 2,
     "Silk": 1,
     "Brave": 1,
-    "Instagram": 1,
     "IE": 1,
+    "Facebook": 1,
     "FirefoxMobile": 1,
-    "Wget": 0
+    "Wget": 0,
+    "UCBrowserMobile": 0
   }
 }
