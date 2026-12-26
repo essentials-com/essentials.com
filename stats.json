@@ -1,20 +1,6 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "domains": [
-    {
-      "date": "2026-11-26",
-      "domains": {
-        "essentials.com": 1759,
-        "essentials.co.uk": 284,
-        "essentials.uk": 192,
-        "essentials.net": 236,
-        "essentials.eu": 253,
-        "essentials.us": 251,
-        "essentials.fr": 219,
-        "essentials.hk": 102,
-        "essentials.tw": 230
-      }
-    },
     {
       "date": "2026-11-27",
       "domains": {
@@ -410,41 +396,45 @@
     {
       "date": "2026-12-25",
       "domains": {
-        "essentials.com": 1851,
-        "essentials.co.uk": 217,
-        "essentials.uk": 105,
-        "essentials.net": 212,
-        "essentials.eu": 133,
-        "essentials.us": 151,
+        "essentials.com": 1862,
+        "essentials.co.uk": 219,
+        "essentials.uk": 107,
+        "essentials.net": 216,
+        "essentials.eu": 136,
+        "essentials.us": 152,
         "essentials.fr": 174,
-        "essentials.hk": 143,
+        "essentials.hk": 148,
         "essentials.tw": 152
       }
+    },
+    {
+      "date": "2026-12-26",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Unknown": 1353,
-    "Chrome": 880,
-    "MobileSafari": 546,
-    "ChromeMobile": 211,
-    "Firefox": 72,
-    "Safari": 62,
+    "Unknown": 1399,
+    "Chrome": 868,
+    "MobileSafari": 558,
+    "ChromeMobile": 222,
+    "Firefox": 71,
+    "Safari": 61,
     "Edge": 53,
-    "ChromeDerivative": 24,
-    "GoogleBot": 22,
-    "SamsungInternet": 12,
+    "GoogleBot": 26,
+    "ChromeDerivative": 13,
     "MobileSafariWebview": 11,
-    "ChromeMobileWebview": 11,
+    "SamsungInternet": 11,
     "Curl": 11,
-    "BingBot": 9,
-    "Opera": 6,
-    "OperaMobile": 4,
+    "ChromeMobileWebview": 10,
+    "BingBot": 8,
+    "Opera": 5,
     "ChromeHeadless": 4,
+    "OperaMobile": 4,
     "YandexBot": 3,
     "AppleBot": 2,
-    "Yandex": 2,
     "Instagram": 2,
     "Silk": 1,
+    "Yandex": 1,
     "Brave": 1,
     "IE": 1,
     "Facebook": 1,
