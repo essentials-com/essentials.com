@@ -409,7 +409,10 @@
     },
     {
       "date": "2026-12-27",
-      "domains": {}
+      "domains": {
+        "essentials.com": 9,
+        "essentials.uk": 1
+      }
     }
   ],
   "browsers": {
