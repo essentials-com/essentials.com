@@ -46,7 +46,7 @@
     {
       "date": "2026-12-02",
       "domains": {
-        "essentials.com": 1978,
+        "essentials.com": 1977,
         "essentials.co.uk": 244,
         "essentials.uk": 118,
         "essentials.net": 205,
@@ -158,7 +158,7 @@
     {
       "date": "2026-12-10",
       "domains": {
-        "essentials.com": 1704,
+        "essentials.com": 1706,
         "essentials.co.uk": 175,
         "essentials.uk": 116,
         "essentials.net": 209,
@@ -176,7 +176,7 @@
         "essentials.co.uk": 204,
         "essentials.uk": 124,
         "essentials.net": 206,
-        "essentials.eu": 151,
+        "essentials.eu": 150,
         "essentials.us": 138,
         "essentials.fr": 148,
         "essentials.hk": 140,
@@ -312,7 +312,7 @@
     {
       "date": "2026-12-21",
       "domains": {
-        "essentials.com": 1696,
+        "essentials.com": 1698,
         "essentials.co.uk": 173,
         "essentials.uk": 105,
         "essentials.net": 202,
@@ -361,7 +361,7 @@
         "essentials.eu": 134,
         "essentials.us": 118,
         "essentials.fr": 148,
-        "essentials.hk": 116,
+        "essentials.hk": 115,
         "essentials.tw": 137
       }
     },
@@ -410,20 +410,20 @@
     {
       "date": "2026-12-28",
       "domains": {
-        "essentials.com": 1499,
-        "essentials.co.uk": 177,
-        "essentials.uk": 97,
+        "essentials.com": 1504,
+        "essentials.co.uk": 180,
+        "essentials.uk": 98,
         "essentials.net": 172,
         "essentials.eu": 102,
-        "essentials.us": 115,
-        "essentials.fr": 112,
-        "essentials.hk": 98,
-        "essentials.tw": 71
+        "essentials.us": 118,
+        "essentials.fr": 121,
+        "essentials.hk": 103,
+        "essentials.tw": 73
       }
     }
   ],
   "browsers": {
-    "Unknown": 1608,
+    "Unknown": 1607,
     "Chrome": 1427,
     "MobileSafari": 604,
     "Firefox": 334,
@@ -448,6 +448,7 @@
     "FirefoxMobile": 1,
     "Brave": 1,
     "Facebook": 1,
+    "AmazonBot": 1,
     "Wget": 0,
     "UCBrowserMobile": 0,
     "Silk": 0,
