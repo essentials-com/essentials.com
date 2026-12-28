@@ -1,20 +1,6 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "domains": [
-    {
-      "date": "2026-11-28",
-      "domains": {
-        "essentials.com": 1668,
-        "essentials.co.uk": 224,
-        "essentials.uk": 122,
-        "essentials.net": 174,
-        "essentials.eu": 124,
-        "essentials.us": 151,
-        "essentials.fr": 162,
-        "essentials.hk": 256,
-        "essentials.tw": 117
-      }
-    },
     {
       "date": "2026-11-29",
       "domains": {
@@ -410,46 +396,51 @@
     {
       "date": "2026-12-27",
       "domains": {
-        "essentials.com": 1715,
+        "essentials.com": 1716,
         "essentials.co.uk": 278,
-        "essentials.uk": 125,
+        "essentials.uk": 126,
         "essentials.net": 186,
-        "essentials.eu": 93,
+        "essentials.eu": 95,
         "essentials.us": 137,
-        "essentials.fr": 125,
-        "essentials.hk": 82,
+        "essentials.fr": 126,
+        "essentials.hk": 84,
         "essentials.tw": 120
       }
+    },
+    {
+      "date": "2026-12-28",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Unknown": 1558,
-    "Chrome": 1039,
-    "MobileSafari": 567,
-    "ChromeMobile": 238,
-    "Firefox": 151,
-    "Safari": 127,
-    "Edge": 109,
-    "GoogleBot": 30,
-    "MobileSafariWebview": 11,
-    "ChromeMobileWebview": 11,
-    "Curl": 11,
+    "Unknown": 1608,
+    "Chrome": 1427,
+    "MobileSafari": 604,
+    "Firefox": 334,
+    "ChromeMobile": 312,
+    "Safari": 258,
+    "Edge": 223,
+    "GoogleBot": 33,
+    "ChromeMobileWebview": 12,
+    "MobileSafariWebview": 10,
     "SamsungInternet": 10,
+    "BingBot": 9,
     "ChromeDerivative": 9,
-    "BingBot": 8,
     "Opera": 7,
+    "Curl": 7,
     "ChromeHeadless": 5,
     "OperaMobile": 4,
-    "YandexBot": 3,
-    "Instagram": 2,
+    "YandexBot": 4,
+    "Instagram": 3,
+    "Yandex": 2,
     "IE": 1,
-    "Facebook": 1,
     "AppleBot": 1,
     "FirefoxMobile": 1,
-    "Yandex": 1,
     "Brave": 1,
+    "Facebook": 1,
     "Wget": 0,
     "UCBrowserMobile": 0,
-    "Silk": 0
+    "Silk": 0,
+    "SmartTV": 0
   }
 }
