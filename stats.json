@@ -1,20 +1,6 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "domains": [
-    {
-      "date": "2026-11-29",
-      "domains": {
-        "essentials.com": 1702,
-        "essentials.co.uk": 212,
-        "essentials.uk": 180,
-        "essentials.net": 202,
-        "essentials.eu": 135,
-        "essentials.us": 165,
-        "essentials.fr": 158,
-        "essentials.hk": 147,
-        "essentials.tw": 112
-      }
-    },
     {
       "date": "2026-11-30",
       "domains": {
@@ -410,47 +396,52 @@
     {
       "date": "2026-12-28",
       "domains": {
-        "essentials.com": 1713,
+        "essentials.com": 1718,
         "essentials.co.uk": 220,
         "essentials.uk": 107,
-        "essentials.net": 184,
+        "essentials.net": 185,
         "essentials.eu": 129,
         "essentials.us": 126,
         "essentials.fr": 146,
         "essentials.hk": 117,
-        "essentials.tw": 83
+        "essentials.tw": 84
       }
+    },
+    {
+      "date": "2026-12-29",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Unknown": 1608,
-    "Chrome": 1427,
-    "MobileSafari": 604,
-    "Firefox": 334,
-    "ChromeMobile": 312,
-    "Safari": 258,
-    "Edge": 223,
-    "GoogleBot": 33,
-    "ChromeMobileWebview": 12,
+    "Unknown": 1640,
+    "Chrome": 1473,
+    "MobileSafari": 606,
+    "Firefox": 353,
+    "ChromeMobile": 309,
+    "Safari": 267,
+    "Edge": 222,
+    "GoogleBot": 34,
+    "ChromeMobileWebview": 11,
+    "BingBot": 10,
     "MobileSafariWebview": 10,
-    "SamsungInternet": 10,
-    "BingBot": 9,
+    "SamsungInternet": 9,
     "ChromeDerivative": 9,
-    "Opera": 7,
-    "Curl": 7,
+    "Curl": 8,
+    "Opera": 5,
     "ChromeHeadless": 5,
-    "OperaMobile": 4,
     "YandexBot": 4,
-    "Instagram": 3,
-    "Yandex": 2,
-    "IE": 1,
+    "OperaMobile": 4,
+    "Instagram": 2,
     "AppleBot": 1,
     "FirefoxMobile": 1,
+    "Yandex": 1,
     "Brave": 1,
     "Facebook": 1,
+    "IE": 0,
     "Wget": 0,
     "UCBrowserMobile": 0,
     "Silk": 0,
-    "SmartTV": 0
+    "SmartTV": 0,
+    "Chromium": 0
   }
 }
