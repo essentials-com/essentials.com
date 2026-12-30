@@ -1,20 +1,6 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "domains": [
-    {
-      "date": "2026-11-30",
-      "domains": {
-        "essentials.com": 1854,
-        "essentials.co.uk": 136,
-        "essentials.uk": 119,
-        "essentials.net": 216,
-        "essentials.eu": 145,
-        "essentials.us": 161,
-        "essentials.fr": 140,
-        "essentials.hk": 140,
-        "essentials.tw": 100
-      }
-    },
     {
       "date": "2026-12-01",
       "domains": {
@@ -410,49 +396,54 @@
     {
       "date": "2026-12-29",
       "domains": {
-        "essentials.com": 1675,
+        "essentials.com": 1680,
         "essentials.co.uk": 217,
         "essentials.uk": 122,
-        "essentials.net": 190,
+        "essentials.net": 192,
         "essentials.eu": 116,
         "essentials.us": 125,
         "essentials.fr": 120,
         "essentials.hk": 78,
         "essentials.tw": 85
       }
+    },
+    {
+      "date": "2026-12-30",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Unknown": 1638,
-    "Chrome": 1473,
+    "Unknown": 1624,
+    "Chrome": 1469,
     "MobileSafari": 606,
-    "Firefox": 353,
-    "ChromeMobile": 310,
-    "Safari": 267,
-    "Edge": 222,
-    "GoogleBot": 34,
-    "ChromeMobileWebview": 11,
-    "BingBot": 10,
+    "Firefox": 351,
+    "ChromeMobile": 314,
+    "Safari": 264,
+    "Edge": 221,
+    "GoogleBot": 35,
+    "ChromeMobileWebview": 12,
+    "BingBot": 11,
     "MobileSafariWebview": 10,
+    "ChromeDerivative": 10,
     "SamsungInternet": 9,
-    "ChromeDerivative": 9,
     "Curl": 8,
-    "Opera": 5,
-    "ChromeHeadless": 5,
+    "ChromeHeadless": 7,
+    "Opera": 6,
     "YandexBot": 4,
     "OperaMobile": 4,
+    "Facebook": 2,
     "Instagram": 2,
     "AmazonBot": 2,
     "AppleBot": 1,
-    "FirefoxMobile": 1,
     "Yandex": 1,
     "Brave": 1,
-    "Facebook": 1,
-    "IE": 0,
     "Wget": 0,
     "UCBrowserMobile": 0,
     "Silk": 0,
+    "IE": 0,
+    "FirefoxMobile": 0,
     "SmartTV": 0,
-    "Chromium": 0
+    "Chromium": 0,
+    "LinkedInBot": 0
   }
 }
