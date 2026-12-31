@@ -1,20 +1,6 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "domains": [
-    {
-      "date": "2026-12-01",
-      "domains": {
-        "essentials.com": 1857,
-        "essentials.co.uk": 172,
-        "essentials.uk": 91,
-        "essentials.net": 204,
-        "essentials.eu": 149,
-        "essentials.us": 152,
-        "essentials.fr": 128,
-        "essentials.hk": 106,
-        "essentials.tw": 101
-      }
-    },
     {
       "date": "2026-12-02",
       "domains": {
@@ -410,46 +396,50 @@
     {
       "date": "2026-12-30",
       "domains": {
-        "essentials.com": 1458,
+        "essentials.com": 1464,
         "essentials.co.uk": 152,
         "essentials.uk": 101,
-        "essentials.net": 220,
+        "essentials.net": 221,
         "essentials.eu": 165,
-        "essentials.us": 124,
+        "essentials.us": 125,
         "essentials.fr": 140,
         "essentials.hk": 104,
         "essentials.tw": 82
       }
+    },
+    {
+      "date": "2026-12-31",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Unknown": 1626,
-    "Chrome": 1470,
-    "MobileSafari": 606,
+    "Unknown": 1672,
+    "Chrome": 1445,
+    "MobileSafari": 594,
     "Firefox": 351,
-    "ChromeMobile": 314,
-    "Safari": 264,
+    "ChromeMobile": 311,
+    "Safari": 266,
     "Edge": 221,
-    "GoogleBot": 35,
-    "ChromeMobileWebview": 12,
-    "BingBot": 11,
-    "MobileSafariWebview": 10,
+    "GoogleBot": 32,
+    "BingBot": 13,
+    "ChromeMobileWebview": 11,
+    "SamsungInternet": 10,
     "ChromeDerivative": 10,
-    "SamsungInternet": 9,
-    "Curl": 8,
-    "ChromeHeadless": 7,
+    "MobileSafariWebview": 9,
     "Opera": 6,
-    "YandexBot": 4,
-    "OperaMobile": 4,
-    "Facebook": 2,
+    "ChromeHeadless": 6,
+    "YandexBot": 5,
+    "Curl": 5,
+    "OperaMobile": 3,
     "Instagram": 2,
+    "Facebook": 2,
     "AmazonBot": 2,
-    "AppleBot": 1,
-    "Yandex": 1,
     "Brave": 1,
-    "Wget": 0,
+    "Yandex": 1,
     "UCBrowserMobile": 0,
     "Silk": 0,
+    "AppleBot": 0,
+    "Wget": 0,
     "IE": 0,
     "FirefoxMobile": 0,
     "SmartTV": 0,
