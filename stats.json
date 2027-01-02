@@ -1,20 +1,6 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "domains": [
-    {
-      "date": "2026-12-03",
-      "domains": {
-        "essentials.com": 1730,
-        "essentials.co.uk": 226,
-        "essentials.uk": 126,
-        "essentials.net": 185,
-        "essentials.eu": 156,
-        "essentials.us": 139,
-        "essentials.fr": 160,
-        "essentials.hk": 103,
-        "essentials.tw": 108
-      }
-    },
     {
       "date": "2026-12-04",
       "domains": {
@@ -410,50 +396,54 @@
     {
       "date": "2027-01-01",
       "domains": {
-        "essentials.com": 1254,
+        "essentials.com": 1260,
         "essentials.co.uk": 199,
         "essentials.uk": 97,
-        "essentials.net": 248,
+        "essentials.net": 251,
         "essentials.eu": 93,
         "essentials.us": 119,
         "essentials.fr": 139,
-        "essentials.hk": 107,
+        "essentials.hk": 108,
         "essentials.tw": 92
       }
+    },
+    {
+      "date": "2027-01-02",
+      "domains": {}
     }
   ],
   "browsers": {
-    "Unknown": 1656,
-    "Chrome": 1412,
-    "MobileSafari": 587,
-    "Firefox": 348,
-    "ChromeMobile": 305,
-    "Safari": 266,
-    "Edge": 221,
-    "GoogleBot": 33,
+    "Unknown": 1644,
+    "Chrome": 1381,
+    "MobileSafari": 554,
+    "Firefox": 354,
+    "ChromeMobile": 293,
+    "Safari": 267,
+    "Edge": 225,
+    "GoogleBot": 29,
+    "ChromeMobileWebview": 16,
     "BingBot": 12,
-    "ChromeMobileWebview": 12,
     "MobileSafariWebview": 10,
     "SamsungInternet": 9,
-    "ChromeDerivative": 8,
-    "Opera": 6,
+    "ChromeDerivative": 9,
+    "Opera": 7,
     "ChromeHeadless": 6,
-    "Curl": 5,
     "YandexBot": 4,
-    "AmazonBot": 3,
+    "Curl": 4,
+    "AmazonBot": 4,
+    "Facebook": 3,
+    "Instagram": 3,
     "OperaMobile": 2,
-    "Facebook": 2,
-    "Instagram": 2,
+    "FirefoxMobile": 1,
+    "Yandex": 1,
     "Silk": 1,
     "AppleBot": 1,
-    "Yandex": 1,
-    "FirefoxMobile": 1,
-    "Wget": 0,
     "IE": 0,
     "Brave": 0,
     "UCBrowserMobile": 0,
     "SmartTV": 0,
     "Chromium": 0,
-    "LinkedInBot": 0
+    "LinkedInBot": 0,
+    "Wget": 0
   }
 }
